@@ -14,7 +14,14 @@ function (JSONModel, Device) {
             var oModel = new JSONModel(Device);
             oModel.setDefaultBindingMode("OneWay");
             return oModel;
+        },
+        createAppModel: function () {
+            var oData = {
+                recipient: {
+                    name: "World"
+                }
+            };
+            return new JSONModel(oData);                        
         }
     };
-
 });

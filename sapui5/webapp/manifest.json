@@ -14,6 +14,17 @@
       "id": "@sap/generator-fiori:basic",
       "version": "1.20.2",
       "toolsId": "99871c02-203d-4a95-9ef5-561430ece66d"
+    },
+    "dataSources": {
+      "mainService": {
+        "uri": "/V2/Northwind/Northwind.svc/",
+        "type": "OData",
+        "settings": {
+          "annotations": [],
+          "localUri": "localService/mainService/metadata.xml",
+          "odataVersion": "2.0"
+        }
+      }
     }
   },
   "sap.ui": {
@@ -51,6 +62,11 @@
         "settings": {
           "bundleName": "logali.sapui5.i18n.i18n"
         }
+      },
+      "": {
+        "dataSource": "mainService",
+        "preload": true,
+        "settings": {}
       }
     },
     "resources": {
@@ -69,8 +85,7 @@
         "type": "View",
         "viewType": "XML",
         "path": "logali.sapui5.view",
-        "async": true,
-        "viewPath": "logali.sapui5.view"
+        "async": true
       },
       "routes": [
         {

@@ -6,5 +6,8 @@ sap.ui.define([
   return BaseController.extend("logali.sapui5.controller.App", {
       onInit() {
       }
+
+
+      
   });
 });
