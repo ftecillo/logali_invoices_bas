@@ -1,0 +1,42 @@
+<mvc:View controllerName="logali.sapui5.controller.InvoicesList"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <List id="invoicesList" headerText="{i18n>invoicesListTitle}" 
+          class="sapUiResponsiveMargin" width="auto" 
+          items="{path: 'northwind>/Invoices',
+                  parameters: {
+                        $top: 5000
+                  },
+                  sorter: { path: 'ShipperName',
+                            group: true, 
+                            groupHeaderFactory: '.groupHeaderFactory' 
+                          }     
+                 }"> 
+        <headerToolbar>
+            <Toolbar>
+                <Title text="{i18n>invoicesListTitleFilter}"/>
+                <ToolbarSpacer />
+                <SearchField width="50%"
+                    search="onFilterInvoices"/>
+            </Toolbar>
+        </headerToolbar>
+        <items>
+            <ObjectListItem title="{northwind>Quantity} x {northwind>ProductName}" 
+                    number="{parts:[ {path: 'northwind>ExtendedPrice'}, 
+                                     {path: 'currency>/usd'} ],
+                             type: 'sap.ui.model.type.Currency',
+                             formatOptions: { showMeasure: false }
+                     }"
+                     numberUnit="{currency>/usd}"
+                     numberState="{= ${northwind>ExtendedPrice} > 50 ? 'Success' : 'Error' }">
+            <!--
+            <firstStatus>
+                <ObjectStatus text="{ path: 'invoices>Status', 
+                                      formatter: '.formatter.invoiceStatus' }">
+                </ObjectStatus>
+            </firstStatus>
+            -->
+            </ObjectListItem>                       
+        </items>
+    </List>
+</mvc:View>

@@ -17,10 +17,18 @@ sap.ui.define([
             UIComponent.prototype.init.apply(this, arguments);
 
             // set the device model
-            this.setModel(models.createDeviceModel(), "device");    
+            this.setModel(models.createDeviceModel(), "device");
             this.setModel(models.createAppModel(), "app");
             // enable routing
-            this.getRouter().initialize();
-        }
+            //           this.getRouter().initialize();
+
+            // Leer el theme definido en el bootstrap activo
+            sap.ui.getCore().applyTheme("sap_belize_plus");
+
+        },
+        
+        exit: function () {
+        },
+        
     });
 });

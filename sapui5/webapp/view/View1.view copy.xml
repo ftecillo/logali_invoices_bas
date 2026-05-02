@@ -1,0 +1,23 @@
+<mvc:View
+    controllerName="logali.sapui5.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+>
+    <Shell >
+        <App id="app2">
+            <Page id="page1" title="{i18n>title}">
+                <content>
+                    <Panel headerText="{i18n>panelTitle}" class="sapUiResponsiveMargin" width="auto" >
+                        <content>
+                            <Button text="{i18n>btnMain}" press="onClic" class="sapUiSmallMarginEnd"/>
+                            <Input value= "{app>/recipient/name}" description="Hola {app>/recipient/name}" 
+                                valueLiveUpdate="true" width= "60%" /> 
+                            <Text id="tmsg" text="{i18n>text1}" wrapping="true" class="sapUiSmallMargin boldElements "/>
+                        </content>
+                    </Panel>
+                </content>
+            </Page>
+        </App>
+    </Shell>
+
+</mvc:View>

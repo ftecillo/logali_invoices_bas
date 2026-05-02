@@ -1,0 +1,10 @@
+<core:FragmentDefinition xmlns="sap.m" xmlns:core="sap.ui.core" xmlns:f="sap.ui.layout.form">
+    <Panel id="pnlFrg1" headerText="{i18n>pnlfrgTitle}" class="sapUIResponsiveMargin" width="50%">
+        <f:SimpleForm id="frm1" editable="true">
+            <f:content>
+                <Label id="lbl" text="{i18n>lblPerson}"/>
+                <Input id="personName" width="40%"/>
+            </f:content>
+        </f:SimpleForm>
+    </Panel>
+</core:FragmentDefinition>

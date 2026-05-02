@@ -12,7 +12,7 @@
       "webRoot": "${workspaceFolder}"
     },
     {
-      "name": "sapui5-config1-Northwind",
+      "name": "sapui5-config1",
       "type": "node",
       "request": "launch",
       "cwd": "${workspaceFolder}",
@@ -26,14 +26,15 @@
       ],
       "args": [
         "--open",
-        "index.html"
+        "test/flp.html#app-preview"
       ],
       "console": "internalConsole",
       "internalConsoleOptions": "openOnSessionStart",
       "outputCapture": "std",
       "env": {
-        "FIORI_TOOLS_URL_PARAMS": "sap-ui-xx-viewCache=false",
-        "run.config": "{\"handlerId\":\"fiori_tools\",\"runnableId\":\"/home/user/projects/Invoices/sapui5\"}"
+        "run.config": "{\"handlerId\":\"fiori_tools\",\"runnableId\":\"/home/user/projects/Invoices/sapui5\"}",
+        "FIORI_TOOLS_BACKEND_CONFIG": "[{\"path\":\"/V2/Northwind/Northwind.svc/\",\"url\":\"https://services.odata.org\",\"destination\":\"Northwind\"}]",
+        "FIORI_TOOLS_URL_PARAMS": "sap-ui-xx-viewCache=false"
       }
     }
   ]

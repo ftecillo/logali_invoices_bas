@@ -1,7 +1,18 @@
 <mvc:View controllerName="logali.sapui5.controller.App"
-    displayBlock="true"
     xmlns:mvc="sap.ui.core.mvc"
-    xmlns="sap.m">
-    <App id="app">
-    </App>
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    displayBlock="true">
+        <App id="app3">
+            <Page id="page1" title="{i18n>title}">
+                <headerContent>
+                    <Button id="btnHeader2" icon="sap-icon://action" 
+                        press="onOpenDialogHeader" class="sapUiSmallMarginEnd"/>
+                </headerContent>            
+                <content>
+                    <mvc:XMLView id='pnlHello2' viewName="logali.sapui5.view.HelloPanel"/>
+                    <mvc:XMLView id='pnlInvoicesList2' viewName="logali.sapui5.view.InvoicesList"/>
+                </content>
+            </Page>
+        </App>
 </mvc:View>

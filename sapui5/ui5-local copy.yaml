@@ -1,4 +1,5 @@
-# yaml-language-server: $schema=https://sap.github.io/ui5-tooling/schema/ui5.yaml.json
+# yaml-language-server: $schema=https://sap.github.io/ui5-tooling/schema/ui5.yaml.jsongit remote remove origin
+
 
 specVersion: "4.0"
 metadata:
